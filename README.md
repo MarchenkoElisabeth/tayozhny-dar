@@ -27,7 +27,7 @@ project/
 
 
 ## Ссылки
-- **GitHub-репозиторий:** ///////////// ССЫЛКА /////////////
+- **GitHub-репозиторий:** https://github.com/MarchenkoElisabeth/tayozhny-dar.git
 - **Опубликованный сайт (GitHub Pages):** ///////////// ССЫЛКА /////////////
 - **Макет Figma:** https://www.figma.com/design/TwJpej1XJO2Qc0s58Lk7IP/Plant-Shop-%E2%80%94-Maket?node-id=0-1&t=6oUeAlMorJeDXsk4-1
 
