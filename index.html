@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Таежный дар</title>
+    <title>Таежный дар — магазин комнатных растений</title>
+    <meta name="description" content="Таежный дар: каталог комнатных растений, уход, корзина и оформление заказа">
+    <meta name="keywords" content="растения, комнатные растения, суккуленты, кактусы, купить растения">
+
+    <!-- Favicon (встроенная SVG-иконка 🌿, чтобы не плодить файлы) -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌿%3C/text%3E%3C/svg%3E">
+
+    <!-- Open Graph (для соцсетей) -->
+    <meta property="og:title" content="Таежный дар — магазин комнатных растений">
+    <meta property="og:description" content="Каталог комнатных растений с фильтрацией, корзиной и оформлением заказа">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/product-1.jpg">    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/script.js"></script>
+</head>
+<body id="top">
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="#top">🌿 Таежный дар</a>
+
+            <nav class="nav" aria-label="Основная навигация">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="#catalog">Каталог</a></li>
+                    <li><a class="nav-link" href="#plants">Уход</a></li>
+                    <li><a class="nav-link" href="#order">Оформление</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button id="cartBtn" class="btn btn-cart" type="button">
+                    Корзина <span id="cartCount" class="cart-count">0</span>
+                </button>
+                <button id="themeBtn" class="btn btn-icon" type="button" aria-label="Переключить тему">🌙</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="container">
+                <h1>Магазин растений</h1>
+                <p class="hero-text">Каталог комнатных растений с фильтрацией, корзиной и оформлением заказа</p>
+                <ul class="hero-features">
+                    <li>Бережная доставка</li>
+                    <li>Удобная оплата</li>
+                    <li>Гарантия качества</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Каталог -->
+        <section id="catalog" class="section">
+            <div class="container">
+                <h2>Каталог</h2>
+
+                <div class="catalog-controls">
+                    <input
+                        type="text"
+                        id="searchInput"
+                        class="input"
+                        placeholder="Поиск по названию или категории..."
+                        aria-label="Поиск по каталогу"
+                    >
+                    <div id="tabsContainer" class="tabs">
+                        <button class="tab active" type="button" data-category="all">Все</button>
+                        <button class="tab" type="button" data-category="favorite">⭐ Избранное</button>
+                    </div>
+                </div>
+
+                <p class="counter">Показано: <span id="counter">0</span> из <span id="total">0</span></p>
+
+                <div id="gallery" class="gallery"></div>
+            </div>
+        </section>
+
+        <!-- Таблица растений и ухода -->
+        <section id="plants" class="section">
+            <div class="container">
+                <h2>Растения и уход</h2>
+                <p class="section-note">Кликните по строке, чтобы выделить растение.</p>
+
+                <div class="table-wrap">
+                    <table class="size-table">
+                        <thead>
+                            <tr>
+                                <th>Категория</th>
+                                <th>Растение</th>
+                                <th>Свет</th>
+                                <th>Полив</th>
+                                <th>Высота, см</th>
+                                <th>Цена</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td rowspan="2">Суккуленты и кактусы</td>
+                                <td>Эхеверия</td>
+                                <td>Яркий рассеянный</td>
+                                <td>Редкий</td>
+                                <td>10–15</td>
+                                <td>850 ₽</td>
+                            </tr>
+                            <tr>
+                                <td>Маммиллярия</td>
+                                <td>Яркий прямой</td>
+                                <td>Редкий</td>
+                                <td>15–25</td>
+                                <td>950 ₽</td>
+                            </tr>
+                            <tr>
+                                <td rowspan="2">Лиственные</td>
+                                <td>Монстера</td>
+                                <td>Рассеянный</td>
+                                <td>Умеренный</td>
+                                <td>100–150</td>
+                                <td>2 900 ₽</td>
+                            </tr>
+                            <tr>
+                                <td>Фикус</td>
+                                <td>Яркий рассеянный</td>
+                                <td>Умеренный</td>
+                                <td>80–120</td>
+                                <td>2 400 ₽</td>
+                            </tr>
+                            <tr>
+                                <td rowspan="2">Цветущие</td>
+                                <td>Орхидея</td>
+                                <td>Яркий рассеянный</td>
+                                <td>Умеренный</td>
+                                <td>40–60</td>
+                                <td>1 800 ₽</td>
+                            </tr>
+                            <tr>
+                                <td>Гибискус</td>
+                                <td>Яркий прямой</td>
+                                <td>Обильный</td>
+                                <td>100–200</td>
+                                <td>2 200 ₽</td>
+                            </tr>
+                            <tr>
+                                <td rowspan="2">Ампельные</td>
+                                <td>Хойя</td>
+                                <td>Яркий рассеянный</td>
+                                <td>Умеренный</td>
+                                <td>30–50</td>
+                                <td>1 300 ₽</td>
+                            </tr>
+                            <tr>
+                                <td>Традесканция</td>
+                                <td>Полутень</td>
+                                <td>Обильный</td>
+                                <td>20–40</td>
+                                <td>900 ₽</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="6">Итого: 8 растений в каталоге</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма заказа -->
+        <section id="order" class="section">
+            <div class="container">
+                <h2>Оформление заказа</h2>
+
+                <form id="orderForm" class="order-form" novalidate>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="orderName">Имя *</label>
+                            <input type="text" id="orderName" name="name" class="input" placeholder="Введите имя" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="orderEmail">Email *</label>
+                            <input type="email" id="orderEmail" name="email" class="input" placeholder="example@mail.ru" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="orderPhone">Телефон *</label>
+                            <input type="tel" id="orderPhone" name="phone" class="input" placeholder="+7 (___) ___-__-__" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="orderAddress">Адрес доставки *</label>
+                            <input type="text" id="orderAddress" name="address" class="input" placeholder="Город, улица, дом, квартира" required>
+                        </div>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="orderDelivery">Способ доставки *</label>
+                        <select id="orderDelivery" name="delivery" class="input" required>
+                            <option value="">Выберите способ</option>
+                            <option value="courier">Курьер</option>
+                            <option value="post">Почта</option>
+                            <option value="pickup">Самовывоз</option>
+                        </select>
+                    </div>
+
+                    <fieldset class="form-fieldset">
+                        <legend>Оплата *</legend>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="payment" value="card" checked>
+                                <span>Картой</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="payment" value="cash">
+                                <span>Наличными</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="payment" value="online">
+                                <span>Онлайн</span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-field">
+                        <label for="orderComment">Комментарий</label>
+                        <textarea id="orderComment" name="comment" class="input" rows="4" placeholder="Пожелания к заказу"></textarea>
+                    </div>
+
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="orderAgree" name="agree" required>
+                        <span>Я согласен(на) с условиями обработки заказа *</span>
+                    </label>
+
+                    <div class="form-actions">
+                        <button type="submit" id="submitBtn" class="btn btn-primary" disabled>Оформить заказ</button>
+                    </div>
+                    <p id="cartHint" class="form-hint hidden">Корзина пуста — добавьте товары в каталоге.</p>
+                    <p id="fieldsHint" class="form-hint hidden">Заполните все обязательные поля.</p>
+
+                    <p id="formMessage" class="form-message hidden" role="status"></p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© 2026 Таежный дар Марченко Е.Г., БПИ-24-РП-1, Москва</p>
+            <a href="#top" class="to-top">Наверх ↑</a>
+        </div>
+    </footer>
+
+    <!-- Модальное окно корзины -->
+    <div id="cartModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+        <div class="modal-content modal-cart">
+            <button class="modal-close" type="button" data-close="cartModal" aria-label="Закрыть">×</button>
+            <h2 id="cartTitle">Корзина</h2>
+            <div id="cartItems" class="cart-items"></div>
+            <p class="cart-total">Итого: <span id="cartTotal">0</span> ₽</p>
+            <button id="checkoutBtn" class="btn btn-primary" type="button">Оформить заказ</button>
+        </div>
+    </div>
+
+    <!-- Модальное окно товара -->
+    <div id="productModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+        <div class="modal-content modal-product">
+            <button class="modal-close" type="button" data-close="productModal" aria-label="Закрыть">×</button>
+            <img id="productModalImg" class="modal-product-img" src="" alt="">
+            <h2 id="productModalTitle"></h2>
+            <p class="modal-product-category" id="productModalCategory"></p>
+            <p class="modal-product-price" id="productModalPrice"></p>
+            <button id="modalAddToCart" class="btn btn-primary" type="button">В корзину</button>
+        </div>
+    </div>
+
+</body>
+</html>
